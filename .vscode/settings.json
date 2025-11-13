@@ -1,0 +1,12 @@
+{
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\Asus\\Downloads\\ResultSet2xml.jar",
+        "c:\\Users\\Asus\\Downloads\\jcalendar-tz-1.3.3-4.jar",
+        "c:\\Users\\Asus\\Downloads\\mysql-connector-java-8.0.28.jar",
+        "c:\\Users\\Asus\\Downloads\\Restaurant-Management-System-Core-Java-Project-master\\Restaurant-Management-System-Core-Java-Project-master\\RMS_GUI.jar"
+    ]
+}
