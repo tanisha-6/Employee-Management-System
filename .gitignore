@@ -1,0 +1,41 @@
+# OS files
+.DS_Store
+
+# IntelliJ IDEA / JetBrains
+.idea/
+*.iml
+
+# VS Code settings
+.vscode/
+
+# Build outputs
+out/
+build/
+target/
+*.class
+
+# Logs
+*.log
+
+# Libraries and dependencies
+*.jar
+*.war
+*.ear
+lib/
+libs/
+
+# Temporary or backup files
+*.tmp
+*.bak
+*.swp
+
+# Database dumps
+*.sql
+Dump*.sql
+
+# Generated files
+*.pdf
+*.docx
+
+# Ignore the JCalendar and external library docs
+.idea/libraries/
